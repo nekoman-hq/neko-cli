@@ -44,6 +44,8 @@
   <a href="docs/plugin-development.md">Build a Plugin</a>
 </p>
 
+> NOTICE, This repository is archived and now read-only. There is no plan on continuing this project any time soon. 
+
 Neko CLI turns standalone executables into one discoverable command tree. Core
 loads installed plugin manifests, routes commands over a stable JSON process
 protocol, renders consistent human and machine output, and applies explicit
